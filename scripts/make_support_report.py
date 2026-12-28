@@ -1,6 +1,6 @@
-from datetime import datetime, timezone
 import os
 import platform
+from datetime import UTC, datetime
 from pathlib import Path
 
 
@@ -17,7 +17,7 @@ version = (
 
 lines = [
     "SUPPORT REPORT",
-    f"created_utc={datetime.now(timezone.utc).isoformat()}",
+    f"created_utc={datetime.now(UTC).isoformat()}",
     f"version={version}",
     f"python={platform.python_version()}",
     f"os={platform.system()} {platform.release()}",
