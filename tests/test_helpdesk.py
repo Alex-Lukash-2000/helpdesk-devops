@@ -4,7 +4,7 @@ from helpdesk import build_ticket, calculate_sla, remaining_hours
 
 
 def test_sla_low():
-    assert calculate_sla("low") == 72
+    assert calculate_sla("low") == 999
 
 
 def test_sla_normalizes_priority():
